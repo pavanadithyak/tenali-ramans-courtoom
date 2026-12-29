@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.wav
+!web/audio/*.wav
+runs/mock/

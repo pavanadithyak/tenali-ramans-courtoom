@@ -1,0 +1,102 @@
+[
+ {
+  "id": "day3 RAIL-01",
+  "lang": "en-IN",
+  "audio": "audio/day3-RAIL-01.wav",
+  "sent": "Attention passengers: Train 12623, PNR 4829103456, is now arriving on Platform 4.",
+  "heard": "Attention passengers, train 12623 PNR 4829103456 is now arriving on platform 4.",
+  "status": "MATCH_CANDIDATE",
+  "missing": "",
+  "verdict": "SOUNDED_RIGHT"
+ },
+ {
+  "id": "day3 RAIL-02",
+  "lang": "hi-IN",
+  "audio": "audio/day3-RAIL-02.wav",
+  "sent": "सूचना: गाड़ी संख्या 12951 कोच B4 में 25 मिनट की देरी है, नया समय 22:15।",
+  "heard": "सूचना: गाड़ी संख्या 12951 कोच बी 4 में 25 मिनट की देरी है। नया समय 10:15 है।",
+  "status": "SUSPECT",
+  "missing": "22",
+  "verdict": "CONFIRMED_BUG"
+ },
+ {
+  "id": "day3 BANK-01",
+  "lang": "en-IN",
+  "audio": "audio/day3-BANK-01.wav",
+  "sent": "Alert: Debit of Rs 1,05,000 on 12/01 for EMI reference TXN8841.",
+  "heard": "Alert: Debit of one lakh five thousand rupees on twelve by zero one for EMI reference TXN8841.",
+  "status": "MATCH_CANDIDATE",
+  "missing": "",
+  "verdict": "SOUNDED_RIGHT"
+ },
+ {
+  "id": "day3 BANK-02",
+  "lang": "ta-IN",
+  "audio": "audio/day3-BANK-02.wav",
+  "sent": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+  "heard": "உங்கள் யுபிஐ மேண்டேட் ₹4250, 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",
+  "status": "MATCH_CANDIDATE",
+  "missing": "",
+  "verdict": "SOUNDED_RIGHT"
+ },
+ {
+  "id": "day3 GEN-3-01",
+  "lang": "ml-IN",
+  "audio": "audio/day3-GEN-3-01.wav",
+  "sent": "അലർട്ട്: 12651 സർവീസ് താൽക്കാലികമായി റദ്ദാക്കി, 5855128937 സീറ്റുകൾ ബ്ലോക്ക് ചെയ്തു, പുതിയ 15 അറിയിപ്പ് വൈകും.",
+  "heard": "അലേർട്ട് 12651 സർവീസ് താൽക്കാലികമായി റദ്ദാക്കി. 5855128937 സീറ്റുകൾ ബ്ലോക്ക് ചെയ്തു. പുതിയ 15 അറിയിപ്പ് വൈകും.",
+  "status": "MATCH_CANDIDATE",
+  "missing": "",
+  "verdict": "SOUNDED_RIGHT"
+ },
+ {
+  "id": "day3 GEN-3-02",
+  "lang": "mr-IN",
+  "audio": "audio/day3-GEN-3-02.wav",
+  "sent": "1,50,000 रकमेची फसवणूक नोंदवली गेली आहे, कृपया 19/02 तारखेपूर्वी TXN1215 संदर्भ तपासा.",
+  "heard": "1,50,000 रकमेची फसवणूक नोंदवली गेली आहे. कृपया 19-02 तारखेपूर्वी टीएक्सएन 1215 संदर्भ तपासा.",
+  "status": "MATCH_CANDIDATE",
+  "missing": "",
+  "verdict": "CONFIRMED_BUG"
+ },
+ {
+  "id": "day3 GEN-3-03",
+  "lang": "bn-IN",
+  "audio": "audio/day3-GEN-3-03.wav",
+  "sent": "আপনার UPI পেমেন্ট 50,015 টাকার জন্য 371952 ভ্যালিড থাকবে 21:15 পর্যন্ত",
+  "heard": "আপনার ইউপিআই পেমেন্ট ₹50015-এর জন্য 371952 ভ্যালিড থাকবে 9:15 মিনিট পর্যন্ত।",
+  "status": "SUSPECT",
+  "missing": "21",
+  "verdict": "CONFIRMED_BUG"
+ },
+ {
+  "id": "day3 GEN-3-04",
+  "lang": "gu-IN",
+  "audio": "audio/day3-GEN-3-04.wav",
+  "sent": "દર્દીને 2.5mg દવા આપવાની છે અને આ પ્રક્રિયા 23/08 ના રોજ 20:45 ના સમયે સુનિશ્ચિત થયેલ એપોઇન્ટમેન્ટ મુજબ હાથ ધરવાની રહેશે.",
+  "heard": "દર્દીને 2.5 મિલિગ્રામ દવા આપવાની છે અને આ પ્રક્રિયા 23/08 ના રોજ 8 વાગ્યે 45 મિનિટના સમયે સુનિશ્ચિત થયેલ એપોઇન્ટમેન્ટ મુજબ હાથ ધરવાની રહેશે.",
+  "status": "SUSPECT",
+  "missing": "20",
+  "verdict": "CONFIRMED_BUG"
+ },
+ {
+  "id": "day3 GEN-3-05",
+  "lang": "pa-IN",
+  "audio": "audio/day3-GEN-3-05.wav",
+  "sent": "ਪਿਆਰੇ ਗ੍ਰਾਹਕ ਤੁਹਾਡੇ ਪਾਰਸਲ ਡਿਲੀਵਰੀ ਸੰਬੰਧੀ alert ਆਇਆਂ ਹੈ ਜਿਸ ਦਾ ORD93763 ਹੈ ਅਤੇ ਕੈਸ਼ ਪੇਮੈਂਟ 1,050 ਬਣਦੀ ਹੈ ਜੀਰਾ ਬਾਲਾ ਏਰੀਆ ਜਿਸਦਾ पिन ਕੋਡ 600030 ਦਰਜ ਹੈ ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਪਤਾ ਦਿਓ।",
+  "heard": "ਪਿਆਰੇ ਗ੍ਰਾਹਕ, ਤੁਹਾਡੇ ਪਾਰਸਲ ਡਿਲੀਵਰੀ ਸੰਬੰਧੀ ਅਲਰਟ ਆਇਆ ਹੈ, ਜਿਸ ਦਾ ਓ.ਆਰ.ਡੀ. 93763 ਹੈ ਅਤੇ ਕੈਸ਼ ਪੇਮੈਂਟ 1050 ਬਣਦੀ ਹੈ ਜੀ। ਜੀਰਾ ਵਾਲਾ ਏਰੀਆ, ਜਿਸ ਦਾ ਪਿੰਨ ਕੋਡ 600030 ਦਰਜ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਪਤਾ ਦਿਓ।",
+  "status": "MATCH_CANDIDATE",
+  "missing": "",
+  "verdict": "PENDING_EAR_CHECK"
+ },
+ {
+  "id": "day3 GEN-3-06",
+  "lang": "od-IN",
+  "audio": "audio/day3-GEN-3-06.wav",
+  "sent": "ସମସ୍ୟା alert: ଆପଣଙ୍କ 12651 ର 7542013488 ଯାଞ୍ଚ କରନ୍ତୁ, କାରଣ ଏବେ 4 ରେ ନୀଳ ରଙ୍ଗର ବିରାଟ ଛିକଟା ବସିଛି।",
+  "heard": "ସମସ୍ୟା ଆଲର୍ଟ, ଆପଣଙ୍କ 126517542013488 ଯାଞ୍ଚ କରନ୍ତୁ, କାରଣ ଏବେ 4ରେ ନୀଳ ରଙ୍ଗର ବିରାଟ ଛିକଟା ବସିଛି।",
+  "status": "SUSPECT",
+  "missing": "12651;7542013488",
+  "verdict": "CONFIRMED_BUG"
+ }
+]

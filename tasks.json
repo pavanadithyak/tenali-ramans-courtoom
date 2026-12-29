@@ -1,0 +1,26 @@
+[
+ {
+  "task": "In web/index.html add a clear link to trials.html under the intro line",
+  "done": false
+ },
+ {
+  "task": "In web/index.html add a name plate under each bot: Tenali (strategist), Raya (judge, you sit here), Chitragupta (scribe), and Shravan labelled 'Saaras, listener'. Readable at 360px",
+  "done": false
+ },
+ {
+  "task": "In the bots SVG give Tenali a bare head with a shikha tuft, Raya a crown, Chitragupta a palm-leaf book and stylus. Keep the blob bodies and colours",
+  "done": false
+ },
+ {
+  "task": "Move the trial screen of web/trials.html into the same visual style as index.html, with the bots on top. Tenali tilts when a clip plays; respect prefers-reduced-motion",
+  "done": false
+ },
+ {
+  "task": "Add Hindi and Tamil versions of the one-line instruction on the first screen; mark them for native review in a code comment",
+  "done": false
+ },
+ {
+  "task": "README: add the five trials, how to run them, and only results found in runs/trials/chitragupta.jsonl with a human ruling",
+  "done": false
+ }
+]

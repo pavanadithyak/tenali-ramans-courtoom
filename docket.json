@@ -1,0 +1,122 @@
+[
+ {
+  "id": "TW-EN-time",
+  "type": "twin",
+  "lang": "en-IN",
+  "crux": "morning or night",
+  "a": "The train leaves at 09:15.",
+  "b": "The train leaves at 21:15."
+ },
+ {
+  "id": "TW-EN-money",
+  "type": "twin",
+  "lang": "en-IN",
+  "crux": "the amount",
+  "a": "Rupees 15,000 will be debited.",
+  "b": "Rupees 50,000 will be debited."
+ },
+ {
+  "id": "TW-EN-neg",
+  "type": "twin",
+  "lang": "en-IN",
+  "crux": "whether the OTP may be shared",
+  "a": "Do share this OTP with the delivery agent.",
+  "b": "Do not share this OTP with the delivery agent."
+ },
+ {
+  "id": "TW-HI-time",
+  "type": "twin",
+  "lang": "hi-IN",
+  "crux": "morning or night",
+  "a": "ट्रेन 09:15 पर निकलेगी।",
+  "b": "ट्रेन 21:15 पर निकलेगी।"
+ },
+ {
+  "id": "TW-BN-time",
+  "type": "twin",
+  "lang": "bn-IN",
+  "crux": "morning or night",
+  "a": "ট্রেন 09:15 টায় ছাড়বে।",
+  "b": "ট্রেন 21:15 টায় ছাড়বে।"
+ },
+ {
+  "id": "TW-GU-time",
+  "type": "twin",
+  "lang": "gu-IN",
+  "crux": "morning or night",
+  "a": "ટ્રેન 08:45 વાગ્યે ઉપડશે.",
+  "b": "ટ્રેન 20:45 વાગ્યે ઉપડશે."
+ },
+ {
+  "id": "RL-EN-bank",
+  "type": "relay",
+  "lang": "en-IN",
+  "crux": "amount, date and reference",
+  "text": "Debit of Rs 1,05,000 on 12/01, reference TXN8841.",
+  "expect": [
+   "105000",
+   "8841"
+  ],
+  "hops": 3
+ },
+ {
+  "id": "RL-HI-rail",
+  "type": "relay",
+  "lang": "hi-IN",
+  "crux": "train number and new time",
+  "text": "गाड़ी संख्या 12951 का नया समय 22:15 है।",
+  "expect": [
+   "12951",
+   "22",
+   "15"
+  ],
+  "hops": 3
+ },
+ {
+  "id": "NZ-EN-otp",
+  "type": "noise",
+  "lang": "en-IN",
+  "crux": "the OTP",
+  "text": "Your OTP is 582914.",
+  "expect": [
+   "582914"
+  ]
+ },
+ {
+  "id": "NZ-TA-upi",
+  "type": "noise",
+  "lang": "ta-IN",
+  "crux": "amount and date",
+  "text": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+  "expect": [
+   "4250",
+   "30",
+   "12"
+  ]
+ },
+ {
+  "id": "OA-EN-HI",
+  "type": "oath",
+  "lang": "en-IN",
+  "crux": "the dose and time",
+  "target": "hi-IN",
+  "text": "Take 2.5 mg at 21:00. Do not take 25 mg.",
+  "expect": [
+   "2.5",
+   "25",
+   "21"
+  ]
+ },
+ {
+  "id": "OA-EN-TA",
+  "type": "oath",
+  "lang": "en-IN",
+  "crux": "the amount and date",
+  "target": "ta-IN",
+  "text": "Pay Rs 15,050 before 05/01.",
+  "expect": [
+   "15050",
+   "5"
+  ]
+ }
+]

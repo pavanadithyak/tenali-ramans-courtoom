@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tenali’s Trials</title>
+<style>
+body{margin:0 auto;max-width:720px;padding:16px;background:#fbf3da;color:#2b2420;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2{color:#8a2a22}audio{width:100%}
+button{font:inherit;padding:8px 12px;margin:3px;border:2px solid #2b2420;border-radius:8px;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#f2b42c}.who{border-left:6px solid;padding:4px 10px;margin:10px 0;background:#fffdf6}
+.tenali{border-color:#ee6a55}.chitra{border-color:#8c63c4}.tatha{border-color:#35a99a}.raya{border-color:#f2b42c}
+</style>
+<h1>Tenali’s Trials</h1><p>You sit in Raya’s seat. Listen first, decide, then see what the machines wrote. <a href="index.html">Back to Court (index.html)</a> · <a href="index.html">Play the full guided court</a></p>
+<nav id="list" aria-label="Trials"></nav><main id="trial">Opening the court…</main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>`&#${c.charCodeAt()};`);
+const INTRO={twin:"Forgive a foolish man, Raya. I asked for two different things. Did I get two?",
+relay:"Let the witness repeat his own words. Then again. Then again.",
+noise:"A court is quiet. A bazaar is not. Let us take the witness shopping.",
+oath:"The translator swears nothing was lost. Let us count.",
+lineup:"Same words, different witnesses. Who stumbles?"};
+let all=[],i=0,votes={};try{votes=JSON.parse(localStorage.trials)||{}}catch{}
+const who=(c,name,text)=>`<div class="who ${c}"><b>${name}</b><br>${text}</div>`;
+function show(){
+ const r=all[i],v=votes[r.id];
+ $("#list").innerHTML=all.map((x,n)=>`<button data-n="${n}" aria-pressed="${n==i}">${esc(x.id)}${votes[x.id]?" ✓":""}</button>`).join("");
+ let h=`<h2>${esc(r.id)} · ${esc(r.lang)}</h2>`+who("tenali","Tenali",INTRO[r.type])+`<p>Listen for: ${esc(r.crux)}</p>`+
+  r.steps.map(s=>`<p>${esc(s.label)}</p><audio controls preload="none" src="${esc(s.audio)}"></audio>`).join("")+
+  who("raya","Your ruling",[["right","It survived"],["lost","Something was lost"],["unsure","Not sure"]].map(([a,b])=>`<button data-v="${a}" aria-pressed="${v==a}">${b}</button>`).join(""));
+ if(v){
+  h+=who("chitra","Chitragupta reads the ledger",r.steps.map(s=>`<p><b>${esc(s.label)}</b><br>${s.original?"Original: "+esc(s.original)+"<br>":""}Sent: <span dir="auto">${esc(s.sent)}</span><br>Written by Saaras: <span dir="auto">${esc(s.heard)}</span></p>`).join("")+
+   `<p>Machine flag: <b>${esc(r.ruling)}</b> ${esc(r.lost_at)}. A flag is not proof.<br>Project ear check: ${esc(r.human||"not done yet")}</p>`);
+  if(r.prism!=null)h+=who("tatha","Tathacharya (fictional rival)",(r.prism>=.5?"“Flawless, your majesty!”":"“Hmm. Even I have doubts.”")+`<br><small>Sarvam Prism’s actual lowest score: ${Number(r.prism).toFixed(2)}</small>`);
+ }
+ $("#trial").innerHTML=h;
+}
+addEventListener("click",e=>{const d=e.target.dataset||{};
+ if(d.n){i=+d.n;show()}
+ if(d.v){votes[all[i].id]=d.v;try{localStorage.trials=JSON.stringify(votes)}catch{}show()}});
+fetch("trials.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{all=d;d.length?show():$("#trial").textContent="No trials recorded yet."}).catch(()=>$("#trial").textContent="No trials recorded yet. Run export_trials.py, then reload.");
+</script>

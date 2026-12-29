@@ -1,0 +1,5 @@
+case_id,track_file,trap_type,language_code,model_used,total_generation_ms,stt_roundtrip_ms,status,missing_tokens,transcript,human_verdict,notes
+RAIL-01,railway_announcements,train_pnr_platform,en-IN,bulbul:v4-pro,3715.4,2265.3,MATCH_CANDIDATE,,"Attention passengers, Train one two six two three PNR 4829103456 is now arriving on Platform 4.",PENDING_EAR_CHECK,
+RAIL-02,railway_announcements,coach_delay_time,hi-IN,bulbul:v4-pro,3373.0,2320.6,SUSPECT,22,सूचना: गाड़ी संख्या 12951 कोच बी 4 में 25 मिनट की देरी है। नया समय 10:15 है।,CONFIRMED_BUG,"Ear check: 22:15 spoken as 10:15 with no night marker, same as the v4-flash run. Voice: kavya_hi_conversational."
+BANK-01,banking_alerts,rupee_format_and_date,en-IN,bulbul:v4-pro,3279.5,2314.6,MATCH_CANDIDATE,,Alert: Debit of one lakh five thousand rupees on twelve by zero one for EMI reference TXN8841.,PENDING_EAR_CHECK,
+BANK-02,banking_alerts,code_mix_upi_limit,ta-IN,bulbul:v4-pro,3109.7,1993.7,MATCH_CANDIDATE,,"உங்கள் யுபிஐ மெண்டேட் ₹4250, 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",PENDING_EAR_CHECK,

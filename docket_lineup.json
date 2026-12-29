@@ -1,0 +1,22 @@
+[
+ {
+  "id": "LU-HI-time",
+  "type": "lineup",
+  "lang": "hi-IN",
+  "crux": "morning or night",
+  "text": "नया समय 22:15 है।",
+  "expect": [
+   "22",
+   "15"
+  ],
+  "witnesses": [
+   {
+    "name": "A"
+   },
+   {
+    "name": "B",
+    "model": "SECOND_MODEL"
+   }
+  ]
+ }
+]

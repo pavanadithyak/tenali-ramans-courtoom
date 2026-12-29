@@ -1,0 +1,342 @@
+[
+ {
+  "id": "TW-EN-time",
+  "type": "twin",
+  "lang": "en-IN",
+  "crux": "morning or night",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.7676422595977783,
+  "steps": [
+   {
+    "label": "a",
+    "sent": "The train leaves at 09:15.",
+    "heard": "The train leaves at nine fifteen.",
+    "original": null,
+    "audio": "audio/trial-1-TW-EN-time_a.wav"
+   },
+   {
+    "label": "b",
+    "sent": "The train leaves at 21:15.",
+    "heard": "The train leaves at twenty one fifteen.",
+    "original": null,
+    "audio": "audio/trial-1-TW-EN-time_b.wav"
+   }
+  ]
+ },
+ {
+  "id": "TW-EN-money",
+  "type": "twin",
+  "lang": "en-IN",
+  "crux": "the amount",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.9555277824401855,
+  "steps": [
+   {
+    "label": "a",
+    "sent": "Rupees 15,000 will be debited.",
+    "heard": "Rupees 15000 will be debited.",
+    "original": null,
+    "audio": "audio/trial-1-TW-EN-money_a.wav"
+   },
+   {
+    "label": "b",
+    "sent": "Rupees 50,000 will be debited.",
+    "heard": "Rupees 50000 will be debited.",
+    "original": null,
+    "audio": "audio/trial-1-TW-EN-money_b.wav"
+   }
+  ]
+ },
+ {
+  "id": "TW-EN-neg",
+  "type": "twin",
+  "lang": "en-IN",
+  "crux": "whether the OTP may be shared",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.9603170156478882,
+  "steps": [
+   {
+    "label": "a",
+    "sent": "Do share this OTP with the delivery agent.",
+    "heard": "Do share this OTP with the delivery agent.",
+    "original": null,
+    "audio": "audio/trial-1-TW-EN-neg_a.wav"
+   },
+   {
+    "label": "b",
+    "sent": "Do not share this OTP with the delivery agent.",
+    "heard": "Do not share this OTP with the delivery agent.",
+    "original": null,
+    "audio": "audio/trial-1-TW-EN-neg_b.wav"
+   }
+  ]
+ },
+ {
+  "id": "TW-HI-time",
+  "type": "twin",
+  "lang": "hi-IN",
+  "crux": "morning or night",
+  "ruling": "SUSPECT",
+  "lost_at": "",
+  "human": "BUG_SPEAKER",
+  "prism": 0.03417136147618294,
+  "steps": [
+   {
+    "label": "a",
+    "sent": "ट्रेन 09:15 पर निकलेगी।",
+    "heard": "ट्रेन 9:15 पर निकलेगी।",
+    "original": null,
+    "audio": "audio/trial-1-TW-HI-time_a.wav"
+   },
+   {
+    "label": "b",
+    "sent": "ट्रेन 21:15 पर निकलेगी।",
+    "heard": "ट्रेन 9 बजकर 15 मिनट पर निकलेगी।",
+    "original": null,
+    "audio": "audio/trial-1-TW-HI-time_b.wav"
+   }
+  ]
+ },
+ {
+  "id": "TW-BN-time",
+  "type": "twin",
+  "lang": "bn-IN",
+  "crux": "morning or night",
+  "ruling": "SUSPECT",
+  "lost_at": "",
+  "human": "BUG_SPEAKER",
+  "prism": 0.054276611655950546,
+  "steps": [
+   {
+    "label": "a",
+    "sent": "ট্রেন 09:15 টায় ছাড়বে।",
+    "heard": "ট্রেন 9:15 মিনিটে ছাড়বে।",
+    "original": null,
+    "audio": "audio/trial-1-TW-BN-time_a.wav"
+   },
+   {
+    "label": "b",
+    "sent": "ট্রেন 21:15 টায় ছাড়বে।",
+    "heard": "ট্রেন 9:15 মিনিটটায় ছাড়বে।",
+    "original": null,
+    "audio": "audio/trial-1-TW-BN-time_b.wav"
+   }
+  ]
+ },
+ {
+  "id": "TW-GU-time",
+  "type": "twin",
+  "lang": "gu-IN",
+  "crux": "morning or night",
+  "ruling": "SUSPECT",
+  "lost_at": "",
+  "human": "BUG_SPEAKER",
+  "prism": 0.05499260127544403,
+  "steps": [
+   {
+    "label": "a",
+    "sent": "ટ્રેન 08:45 વાગ્યે ઉપડશે.",
+    "heard": "ટ્રેન 8 વાગ્યે 45 મિનિટ વાગે ઉપડશે.",
+    "original": null,
+    "audio": "audio/trial-1-TW-GU-time_a.wav"
+   },
+   {
+    "label": "b",
+    "sent": "ટ્રેન 20:45 વાગ્યે ઉપડશે.",
+    "heard": "ટ્રેન 8 વાગ્યે 45 મિનિટ વાગ્યે ઉપડશે.",
+    "original": null,
+    "audio": "audio/trial-1-TW-GU-time_b.wav"
+   }
+  ]
+ },
+ {
+  "id": "RL-EN-bank",
+  "type": "relay",
+  "lang": "en-IN",
+  "crux": "amount, date and reference",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.9696783423423767,
+  "steps": [
+   {
+    "label": "round 1",
+    "sent": "Debit of Rs 1,05,000 on 12/01, reference TXN8841.",
+    "heard": "Debit of one lakh five thousand rupees on twelfth January, reference TXN 8841.",
+    "original": null,
+    "audio": "audio/trial-1-RL-EN-bank_hop1.wav"
+   },
+   {
+    "label": "round 2",
+    "sent": "Debit of one lakh five thousand rupees on twelfth January, reference TXN 8841.",
+    "heard": "Debit of one lakh five thousand rupees on twelfth January, reference TXN8841.",
+    "original": null,
+    "audio": "audio/trial-1-RL-EN-bank_hop2.wav"
+   },
+   {
+    "label": "round 3",
+    "sent": "Debit of one lakh five thousand rupees on twelfth January, reference TXN8841.",
+    "heard": "Debit of one lakh five thousand rupees on twelfth January, reference TXN 8841.",
+    "original": null,
+    "audio": "audio/trial-1-RL-EN-bank_hop3.wav"
+   }
+  ]
+ },
+ {
+  "id": "RL-HI-rail",
+  "type": "relay",
+  "lang": "hi-IN",
+  "crux": "train number and new time",
+  "ruling": "SUSPECT",
+  "lost_at": "round 1",
+  "human": "BUG_SPEAKER",
+  "prism": 0.029438618570566177,
+  "steps": [
+   {
+    "label": "round 1",
+    "sent": "गाड़ी संख्या 12951 का नया समय 22:15 है।",
+    "heard": "गाड़ी संख्या 12951 का नया समय 10:15 है।",
+    "original": null,
+    "audio": "audio/trial-1-RL-HI-rail_hop1.wav"
+   }
+  ]
+ },
+ {
+  "id": "NZ-EN-otp",
+  "type": "noise",
+  "lang": "en-IN",
+  "crux": "the OTP",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.9765080213546753,
+  "steps": [
+   {
+    "label": "quiet court",
+    "sent": "Your OTP is 582914.",
+    "heard": "Your OTP is 582914.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-EN-otp.wav"
+   },
+   {
+    "label": "noise, SNR 20 dB",
+    "sent": "Your OTP is 582914.",
+    "heard": "Your OTP is 582914.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-EN-otp_snr20.wav"
+   },
+   {
+    "label": "noise, SNR 10 dB",
+    "sent": "Your OTP is 582914.",
+    "heard": "Your OTP is 582914.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-EN-otp_snr10.wav"
+   },
+   {
+    "label": "noise, SNR 5 dB",
+    "sent": "Your OTP is 582914.",
+    "heard": "Your OTP is 582914.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-EN-otp_snr5.wav"
+   },
+   {
+    "label": "noise, SNR 0 dB",
+    "sent": "Your OTP is 582914.",
+    "heard": "Your OTP is 582914.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-EN-otp_snr0.wav"
+   }
+  ]
+ },
+ {
+  "id": "NZ-TA-upi",
+  "type": "noise",
+  "lang": "ta-IN",
+  "crux": "amount and date",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.9746344089508057,
+  "steps": [
+   {
+    "label": "quiet court",
+    "sent": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+    "heard": "உங்கள் யுபிஐ மேண்டேட் ₹4250, 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-TA-upi.wav"
+   },
+   {
+    "label": "noise, SNR 20 dB",
+    "sent": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+    "heard": "உங்கள் யுபிஐ மேண்டேட் ₹4250, 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-TA-upi_snr20.wav"
+   },
+   {
+    "label": "noise, SNR 10 dB",
+    "sent": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+    "heard": "உங்க யுபிஐ மேண்டேட் ₹4250, 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-TA-upi_snr10.wav"
+   },
+   {
+    "label": "noise, SNR 5 dB",
+    "sent": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+    "heard": "உங்க யுபிஐ மேண்டேட் ₹4250 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-TA-upi_snr5.wav"
+   },
+   {
+    "label": "noise, SNR 0 dB",
+    "sent": "உங்க UPI mandate Rs 4,250, 30/12 அன்று auto-debit ஆகும்.",
+    "heard": "உங்க யுபிஐ மேண்டேட் ₹4250 30/12 அன்று ஆட்டோ டெபிட் ஆகும்.",
+    "original": null,
+    "audio": "audio/trial-1-NZ-TA-upi_snr0.wav"
+   }
+  ]
+ },
+ {
+  "id": "OA-EN-HI",
+  "type": "oath",
+  "lang": "en-IN",
+  "crux": "the dose and time",
+  "ruling": "SUSPECT",
+  "lost_at": "speaker or listener",
+  "human": "UNSURE",
+  "prism": 0.06663227081298828,
+  "steps": [
+   {
+    "label": "translated",
+    "sent": "21:00 बजे 2.5 मिलीग्राम ले लीजिए। 25 मिलीग्राम न लें।",
+    "heard": "9 बजे 2.5 मिलीग्राम ले लीजिए, 25 मिलीग्राम न लें।",
+    "original": "Take 2.5 mg at 21:00. Do not take 25 mg.",
+    "audio": "audio/trial-1-OA-EN-HI.wav"
+   }
+  ]
+ },
+ {
+  "id": "OA-EN-TA",
+  "type": "oath",
+  "lang": "en-IN",
+  "crux": "the amount and date",
+  "ruling": "KEPT",
+  "lost_at": "",
+  "human": "SOUNDED_RIGHT",
+  "prism": 0.974474310874939,
+  "steps": [
+   {
+    "label": "translated",
+    "sent": "15,050 ரூபாய் 05/01-க்கு முன்னாடி செலுத்தணும்.",
+    "heard": "15050 ரூபாய் 05/01-க்கு முன்னாடி செலுத்தணும்.",
+    "original": "Pay Rs 15,050 before 05/01.",
+    "audio": "audio/trial-1-OA-EN-TA.wav"
+   }
+  ]
+ }
+]
